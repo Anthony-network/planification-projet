@@ -43,14 +43,14 @@ Arbitrage proposé si la date ne tient pas : TODO(TP1.2-b) — sur quelle autre 
 
 | element | type |
 |---|---|
-| Maquettes des écrans de commande | TODO(TP1.3-a) |
-| Interviewer trois cafés clients | TODO(TP1.3-a) |
-| Choix du prestataire de paiement validé par Nadège | TODO(TP1.3-a) |
-| Guide d'utilisation pour les cafés | TODO(TP1.3-a) |
-| Former l'équipe de Karim | TODO(TP1.3-a) |
-| Recette signée par Odile | TODO(TP1.3-a) |
-| Application installée sur le serveur de production | TODO(TP1.3-a) |
-| Rédiger les textes des écrans | TODO(TP1.3-a) |
+| Maquettes des écrans de commande | Jalon |
+| Interviewer trois cafés clients | Activité |
+| Choix du prestataire de paiement validé par Nadège | Livrable |
+| Guide d'utilisation pour les cafés | Livrable |
+| Former l'équipe de Karim | Activité |
+| Recette signée par Odile | Livrable |
+| Application installée sur le serveur de production | Livrable |
+| Rédiger les textes des écrans | Activité |
 
 
 ## Bonus
