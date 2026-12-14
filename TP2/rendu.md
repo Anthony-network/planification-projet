@@ -17,10 +17,10 @@ Pour la date, écrivez 01/03/2027 pour la mise en service, et « à dater au TP5
 
 | jalon | date | decision | decideur |
 |---|---|---|---|
-| Cadrage validée |01/03/2027|Sert à validée avant la conception de la plateforme|  |
-| Réalisation validée |01/03/2027|Sert à validée la réalisation|  |
-| Recette validée |01/03/2027|Sert à validée la mise en service|  |
-| Mise en service validée |01/03/2027|Sert à validée l'application|  |
+| Cadrage validée |01/03/2027|Lancer la réalisation | Directrice financière   |
+| Réalisation validée |01/03/2027|Lancer la recette |Directeur technique  |
+| Recette validée |01/03/2027|Lancer la mise en service| Responsable qualité  |
+| Formation des équipes validée |01/03/2027|D'accord pour la mise en service de l'applications Responsable des entrepot |
 
 
 ## Bonus
