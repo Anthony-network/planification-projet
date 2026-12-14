@@ -43,7 +43,7 @@ Arbitrage proposé si la date ne tient pas : TODO(TP1.2-b) — sur quelle autre 
 
 | element | type |
 |---|---|
-| Maquettes des écrans de commande | Jalon |
+| Maquettes des écrans de commande | Livrable |
 | Interviewer trois cafés clients | Activité |
 | Choix du prestataire de paiement validé par Nadège | Jalon |
 | Guide d'utilisation pour les cafés | Livrable |
