@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?><project name="Application de commande en ligne — GrandArome (fictif)" company="GrandArome (fictif)" webLink="" view-date="2026-12-07" view-index="0" version="3.4.3400" locale="fr_FR">
     <description><![CDATA[Cas fictif, exercice pédagogique. Lancement le lundi 07/12/2026 ; mise en service imposée le lundi 01/03/2027.]]></description>
     <view zooming-state="default:3" id="gantt-chart">
-        <field id="tpd3" name="Nom" width="284" order="0"/>
-        <field id="tpd4" name="Date de début" width="116" order="1"/>
-        <field id="tpd5" name="Date de fin" width="116" order="2"/>
-        <field id="tpd6" name="Durée" width="65" order="3"/>
-        <field id="tpd9" name="Prédécesseurs" width="103" order="4"/>
-        <field id="tpc0" name="Decideur" width="47" order="5"/>
+        <field id="tpd3" name="Nom" width="102" order="0"/>
+        <field id="tpd4" name="Date de début" width="44" order="1"/>
+        <field id="tpd5" name="Date de fin" width="44" order="2"/>
+        <field id="tpd6" name="Durée" width="24" order="3"/>
+        <field id="tpd9" name="Prédécesseurs" width="38" order="4"/>
+        <field id="tpc0" name="Decideur" width="49" order="5"/>
         <option id="filter.completedTasks" value="false"/>
         <option id="filter.dueTodayTasks" value="false"/>
         <option id="filter.overdueTasks" value="false"/>
         <option id="filter.inProgressTodayTasks" value="false"/>
-        <option id="divider" value="0.4779947916666667"/>
+        <option id="divider" value="0.20781249999999998"/>
         <option id="color.recent"><![CDATA[#800080]]></option>
         <filters>
             <filter title="filter.completedTasks" description="" is-built-in="true" is-enabled="false"/>
@@ -21,8 +21,8 @@
         </filters>
     </view>
     <view id="resource-table">
-        <field id="0" name="Nom" width="551" order="0"/>
-        <field id="1" name="Rôle par défaut" width="207" order="1"/>
+        <field id="0" name="Nom" width="542" order="0"/>
+        <field id="1" name="Rôle par défaut" width="205" order="1"/>
     </view>
     <!-- -->
     <calendars>
@@ -53,65 +53,63 @@
             <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
             <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
             <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
-            <taskproperty id="tpc0" name="Decideur" type="custom" valuetype="text">
-                <simple-select select="name"/>
-            </taskproperty>
+            <taskproperty id="tpc0" name="Decideur" type="custom" valuetype="text" defaultvalue="Directrice financière"/>
         </taskproperties>
         <task id="24" uid="89c98e81505045e2894a2cb93d503539" name="Site commande de cafés" color="#800080" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
-            <customproperty taskproperty-id="tpc0" value="Site commande de cafés"/>
+            <customproperty taskproperty-id="tpc0" value="ROW ()"/>
         </task>
-        <task id="25" uid="a2d23515396d4eac900c9f4dcbad5c34" name="Cadrage" meeting="false" start="2026-12-07" duration="1" complete="0" expand="false">
-            <customproperty taskproperty-id="tpc0" value="Cadrage"/>
+        <task id="25" uid="a2d23515396d4eac900c9f4dcbad5c34" name="Cadrage" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
+            <customproperty taskproperty-id="tpc0" value="ROW ()"/>
             <task id="26" uid="0deaa094f58d4d69a2cd4eefc785f7ee" name="Commande en ligne : choix des cafés et des quantités, validation" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
-                <customproperty taskproperty-id="tpc0" value="Commande en ligne : choix des cafés et des quantités, validation"/>
+                <customproperty taskproperty-id="tpc0" value="ROW ()"/>
             </task>
             <task id="27" uid="0414796273da499e8f62eecbd38f7286" name="Maquettes des écrans de commande" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
-                <customproperty taskproperty-id="tpc0" value="Maquettes des écrans de commande"/>
+                <customproperty taskproperty-id="tpc0" value="ROW ()"/>
             </task>
             <task id="28" uid="8c69217f1f294047944daeee8e42ddb5" name="Choix du prestataire de paiement validé par Nadège" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
-                <customproperty taskproperty-id="tpc0" value="Choix du prestataire de paiement validé par Nadège"/>
+                <customproperty taskproperty-id="tpc0" value="ROW ()"/>
             </task>
             <task id="29" uid="88de8b15e5cf42f3be333335336b2294" name="Cadrage validée" meeting="true" start="2026-12-07" duration="0" complete="0" expand="true">
-                <customproperty taskproperty-id="tpc0" value="Cadrage validée"/>
+                <customproperty taskproperty-id="tpc0" value="ROW ()"/>
             </task>
         </task>
         <task id="30" uid="41de049b6c674db5a33c007f14e69486" name="Conception &amp; Réalisation" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
-            <customproperty taskproperty-id="tpc0" value="Conception &amp; Réalisation"/>
+            <customproperty taskproperty-id="tpc0" value="ROW ()"/>
             <task id="31" uid="d84deb02c6f34adb9982990b5555187c" name="Transmission des commandes à l'entrepôt" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
-                <customproperty taskproperty-id="tpc0" value="Transmission des commandes à l'entrepôt"/>
+                <customproperty taskproperty-id="tpc0" value="ROW ()"/>
             </task>
             <task id="32" uid="87d101e25ec145ac8a2c82cd456ef6ce" name="Mail de confirmation au client" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
-                <customproperty taskproperty-id="tpc0" value="Mail de confirmation au client"/>
+                <customproperty taskproperty-id="tpc0" value="ROW ()"/>
             </task>
             <task id="33" uid="17d95d7c6cc147a49778dffe3d13e9ee" name="Paiement en ligne (module du prestataire, intégré par l'équipe)" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
-                <customproperty taskproperty-id="tpc0" value="Paiement en ligne (module du prestataire, intégré par l'équipe)"/>
+                <customproperty taskproperty-id="tpc0" value="ROW ()"/>
             </task>
             <task id="35" uid="7b614958f8c749c7b023eb34f177baf6" name="Guide d'utilisation pour les cafés" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
-                <customproperty taskproperty-id="tpc0" value="Guide d'utilisation pour les cafés"/>
+                <customproperty taskproperty-id="tpc0" value="ROW ()"/>
             </task>
             <task id="36" uid="9c78a3b9169241db9248df428668f1c0" name="Historique des commandes du client" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
-                <customproperty taskproperty-id="tpc0" value="Historique des commandes du client"/>
+                <customproperty taskproperty-id="tpc0" value="ROW ()"/>
+            </task>
+            <task id="38" uid="7bb66172159b4745a270c7257f18ce76" name="Conception &amp; Réalisation validée" meeting="true" start="2026-12-07" duration="0" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="ROW ()"/>
             </task>
         </task>
         <task id="40" uid="3752098819ac4ec98033a207c27aae38" name="Recette" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
-            <customproperty taskproperty-id="tpc0" value="Recette"/>
+            <customproperty taskproperty-id="tpc0" value="ROW ()"/>
             <task id="41" uid="e0afaf477d9f48a09a668a0069b68385" name="Recette signée par Odile" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
-                <customproperty taskproperty-id="tpc0" value="Recette signée par Odile"/>
+                <customproperty taskproperty-id="tpc0" value="ROW ()"/>
             </task>
             <task id="42" uid="30883012da4d4e25b0fa67d1499ae511" name="Recette validée" meeting="true" start="2026-12-07" duration="0" complete="0" expand="true">
-                <customproperty taskproperty-id="tpc0" value="Recette validée"/>
+                <customproperty taskproperty-id="tpc0" value="ROW ()"/>
             </task>
         </task>
         <task id="43" uid="f5a4e31260af4da4b75c14ec4360c91a" name="Mise en service" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
-            <customproperty taskproperty-id="tpc0" value="Mise en service"/>
-            <task id="44" uid="3688aa1ae4b44a338183df43f4561ad2" name="Mise en service validée le premier mars 2027" meeting="true" start="2026-12-07" duration="0" complete="0" expand="true">
-                <customproperty taskproperty-id="tpc0" value="Mise en service validée le premier mars 2027"/>
-            </task>
+            <customproperty taskproperty-id="tpc0" value="ROW ()"/>
             <task id="34" uid="990ecfd4827e4451b8134fd148c95464" name="Formation de l'équipe de l'entrepôt" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
-                <customproperty taskproperty-id="tpc0" value="Formation de l'équipe de l'entrepôt"/>
+                <customproperty taskproperty-id="tpc0" value="ROW ()"/>
             </task>
-            <task id="38" uid="7bb66172159b4745a270c7257f18ce76" name="Formation des équipes validée" meeting="true" start="2026-12-07" duration="0" complete="0" expand="true">
-                <customproperty taskproperty-id="tpc0" value="Formation des équipes validée"/>
+            <task id="44" uid="3688aa1ae4b44a338183df43f4561ad2" name="Mise en service validée le premier mars 2027" meeting="true" start="2026-12-07" duration="0" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="ROW ()"/>
             </task>
         </task>
     </tasks>
