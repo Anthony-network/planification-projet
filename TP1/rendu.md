@@ -21,7 +21,10 @@ Mise en production d'une plateforme de commande pour le premier mars 2027.
 
 ### Hors périmètre (3 au moins)
 
-TODO(TP1.1-b)
+- Pas d'application mobile
+- Pas programme de fidélité
+- Pas de suivie en temps réels des livreurs
+- Pas de commande pour les particuliers
 
 
 ## TP1.2 Le triangle
