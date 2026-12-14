@@ -35,6 +35,7 @@ Contrainte fixée par Thomas : TODO(TP1.2-a) — périmètre, délai ou coût, e
 - Le budget à déjà est déja votée en CA est je peut pas être modifier sauf par demande écrite.
 
 Arbitrage proposé si la date ne tient pas : TODO(TP1.2-b) — sur quelle autre contrainte, et comment.
+- Le module de paiement en ligne est fourni par un prestataire extérieur ; l'équipe l'intègre. Le faire intégrer par le prestataire.
 
 ## TP1.3 Livrable, activité ou jalon
 
