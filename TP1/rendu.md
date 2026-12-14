@@ -57,6 +57,9 @@ Arbitrage proposé si la date ne tient pas : TODO(TP1.2-b) — sur quelle autre 
 
 - Le module de paiement fourni par le prestataire n'arrive pas à temps: Cela impacte le delai.
 - La formation des utilisateurs n'arrive pas avant la date de mise en service: Cela impacte le delai
-- La 
+- Augmentation du cout du module de paiement: Cela impacte le cout
+- Les clients pro continu de commander par téléphone: Cela impacte le perimetre
+
+
 
 
