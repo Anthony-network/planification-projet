@@ -32,7 +32,7 @@ Mise en production d'une plateforme de commande pour le premier mars 2027.
 Contrainte fixée par Thomas : TODO(TP1.2-a) — périmètre, délai ou coût, et pourquoi.
 - Uniquement sur la plateforme de commande, ne pas toucher au site vitrine 
 - L'application de commande doit être en production le 1/03/2027
-- Le budget à déjà était votée en CA est je peut pas être modifier.
+- Le budget à déjà est déja votée en CA est je peut pas être modifier sauf par demande écrite.
 
 Arbitrage proposé si la date ne tient pas : TODO(TP1.2-b) — sur quelle autre contrainte, et comment.
 
