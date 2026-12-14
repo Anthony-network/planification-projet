@@ -55,6 +55,8 @@ Arbitrage proposé si la date ne tient pas : TODO(TP1.2-b) — sur quelle autre 
 
 ## Bonus
 
-TODO(TP1.B1)
+- Le module de paiement fourni par le prestataire n'arrive pas à temps: Cela impacte le delai.
+- La formation des utilisateurs n'arrive pas avant la date de mise en service: Cela impacte le delai
+- La 
 
 
