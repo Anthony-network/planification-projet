@@ -1,12 +1,29 @@
-<?xml version="1.0" encoding="UTF-8"?><project name="Application de commande en ligne — GrandArome (fictif)" company="GrandArome (fictif)" webLink="" view-date="2026-12-07" view-index="0" version="3.4.3400" locale="fr">
+<?xml version="1.0" encoding="UTF-8"?><project name="Application de commande en ligne — GrandArome (fictif)" company="GrandArome (fictif)" webLink="" view-date="2026-12-07" view-index="0" version="3.4.3400" locale="fr_FR">
     <description><![CDATA[Cas fictif, exercice pédagogique. Lancement le lundi 07/12/2026 ; mise en service imposée le lundi 01/03/2027.]]></description>
     <view zooming-state="default:3" id="gantt-chart">
-        <field id="tpd3" name="Nom" width="220" order="0"/>
-        <field id="tpd4" name="Date de début" width="90" order="1"/>
-        <field id="tpd5" name="Date de fin" width="90" order="2"/>
-        <field id="tpd6" name="Durée" width="50" order="3"/>
-        <field id="tpd9" name="Prédécesseurs" width="80" order="4"/>
+        <field id="tpd3" name="Nom" width="303" order="0"/>
+        <field id="tpd4" name="Date de début" width="124" order="1"/>
+        <field id="tpd5" name="Date de fin" width="124" order="2"/>
+        <field id="tpd6" name="Durée" width="69" order="3"/>
+        <field id="tpd9" name="Prédécesseurs" width="111" order="4"/>
+        <option id="filter.completedTasks" value="false"/>
+        <option id="filter.dueTodayTasks" value="false"/>
+        <option id="filter.overdueTasks" value="false"/>
+        <option id="filter.inProgressTodayTasks" value="false"/>
+        <option id="divider" value="0.4779947916666667"/>
+        <option id="color.recent"><![CDATA[#e64d4d #00ffff]]></option>
+        <filters>
+            <filter title="filter.completedTasks" description="" is-built-in="true" is-enabled="false"/>
+            <filter title="filter.dueTodayTasks" description="" is-built-in="true" is-enabled="false"/>
+            <filter title="filter.overdueTasks" description="" is-built-in="true" is-enabled="false"/>
+            <filter title="filter.inProgressTodayTasks" description="" is-built-in="true" is-enabled="false"/>
+        </filters>
     </view>
+    <view id="resource-table">
+        <field id="0" name="Nom" width="555" order="0"/>
+        <field id="1" name="Rôle par défaut" width="208" order="1"/>
+    </view>
+    <!-- -->
     <calendars>
         <day-types>
             <day-type id="0"/>
@@ -36,6 +53,14 @@
             <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
             <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
         </taskproperties>
+        <task id="0" uid="6215a631e2f14ac3abc788b3f84219a0" name="Maquettes des écrans de commande" color="#00ffff" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true"/>
+        <task id="1" uid="7f0d6ba6457b4b7b960d647e2e4d93b2" name="Interviewer trois cafés clients" color="#e64d4d" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true"/>
+        <task id="2" uid="1143dd0133804263be6e1575f33df8c9" name="Choix du prestataire de paiement validé par Nadège" meeting="true" start="2026-12-07" duration="0" complete="0" expand="true"/>
+        <task id="3" uid="e304886fad524e889ac99d71fd7c5a3b" name="Guide d'utilisation pour les cafés" color="#00ffff" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true"/>
+        <task id="4" uid="10a2d6aed95c466da5d1b32c2f01070b" name="Former l'équipe de Karim" color="#e64d4d" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true"/>
+        <task id="5" uid="969a70f25a4840108226412d7fe6494a" name="Recette signée par Odile" meeting="true" start="2026-12-07" duration="0" complete="0" expand="true"/>
+        <task id="6" uid="d1ddea58ea14427cb85b80ff8b67aa3d" name="Application installée sur le serveur de production" color="#00ffff" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true"/>
+        <task id="7" uid="52b0a753e5404dbb91134528ce4364ab" name="Rédiger les textes des écrans" color="#e64d4d" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true"/>
     </tasks>
     <resources>
         <resource id="0" name="Analyste" function="Default:1" contacts="" phone=""/>
@@ -44,11 +69,8 @@
         <resource id="3" name="Testeuse" function="Default:1" contacts="" phone=""/>
         <resource id="4" name="Karim Caisse" function="Default:1" contacts="" phone=""/>
     </resources>
-    <allocations>
-    </allocations>
-    <vacations>
-    </vacations>
-    <previous>
-    </previous>
+    <allocations/>
+    <vacations/>
+    <previous/>
     <roles roleset-name="Default"/>
 </project>
