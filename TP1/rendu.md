@@ -8,7 +8,7 @@ Votre pari avant de commencer : la mise en service du 01/03/2027 vous semble-t-e
 
 ### Objectif
 
-TODO(TP1.1-a) — le livrable, et sa date de mise en service.
+Mise en production d'une plateforme de commande en ligne pour le premier mars 2027.
 
 ### Inclus (repris du cas, déjà rempli)
 
