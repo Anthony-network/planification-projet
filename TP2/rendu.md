@@ -17,10 +17,10 @@ Pour la date, écrivez 01/03/2027 pour la mise en service, et « à dater au TP5
 
 | jalon | date | decision | decideur |
 |---|---|---|---|
-| TODO(TP2.2-b) |  |  |  |
-| TODO(TP2.2-b) |  |  |  |
-| TODO(TP2.2-b) |  |  |  |
-| TODO(TP2.2-b) |  |  |  |
+| Cadrage validée |01/03/2027|  |  |
+| Réalisation validée |01/03/2027|  |  |
+| Recette validée |01/03/2027|  |  |
+| Mise en service validée |01/03/2027|  |  |
 
 
 ## Bonus
