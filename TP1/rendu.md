@@ -45,10 +45,10 @@ Arbitrage proposé si la date ne tient pas : TODO(TP1.2-b) — sur quelle autre 
 |---|---|
 | Maquettes des écrans de commande | Jalon |
 | Interviewer trois cafés clients | Activité |
-| Choix du prestataire de paiement validé par Nadège | Livrable |
+| Choix du prestataire de paiement validé par Nadège | Jalon |
 | Guide d'utilisation pour les cafés | Livrable |
 | Former l'équipe de Karim | Activité |
-| Recette signée par Odile | Livrable |
+| Recette signée par Odile | Jalon |
 | Application installée sur le serveur de production | Livrable |
 | Rédiger les textes des écrans | Activité |
 
@@ -56,3 +56,5 @@ Arbitrage proposé si la date ne tient pas : TODO(TP1.2-b) — sur quelle autre 
 ## Bonus
 
 TODO(TP1.B1)
+
+
