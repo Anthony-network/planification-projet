@@ -25,6 +25,14 @@ Pour la date, écrivez 01/03/2027 pour la mise en service, et « à dater au TP5
 
 ## Bonus
 
-TODO(TP2.B1)
+B1. Trois lots décrits
+Cadrage: 
+Le cadrage est validée par la directrice financière, cela permet que les prérequis à la réalisations de l'application. On retrouve la définition du besoins de l'application, la problématique. 
+Conception & réalisation:
+La conception & la réalisation est validée par le directeur technique, cela permet de développer l'application avec les prérequis prédéfini précédemment.
+Recette:
+La recette est validée par la responsable qualité, cela permet d'effectuer des testes technique et fonctionnelle avant la mise en production de l'application.
+
+
 
 
