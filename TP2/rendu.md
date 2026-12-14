@@ -20,7 +20,7 @@ Pour la date, écrivez 01/03/2027 pour la mise en service, et « à dater au TP5
 | Cadrage validée |01/03/2027|Lancer la réalisation | Directrice financière   |
 | Réalisation validée |01/03/2027|Lancer la recette |Directeur technique  |
 | Recette validée |01/03/2027|Lancer la mise en service| Responsable qualité  |
-| Formation des équipes validée |01/03/2027|D'accord pour la mise en service de l'applications Responsable des entrepot |
+| Formation des équipes validée |01/03/2027|D'accord pour la mise en service de l'applications | Chef d'entrepot |
 
 
 ## Bonus
