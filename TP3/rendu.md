@@ -44,5 +44,12 @@ Si une personne passe moin de temps sur une tache, la durée de la réalisation 
 ## Bonus
 
 TODO(TP3.B1)
+B1.
 
 TP3.B2 (planning.gan) : TODO(TP3.B2)
+Total: 29 000
+Lots 1: 12 000
+Lots 2: 6 500
+Lots 3: 4 000
+Lots 4: 3 000
+Lots 5: 3 000
