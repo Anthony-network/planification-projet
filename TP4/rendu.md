@@ -28,21 +28,21 @@ capacite = (jours_ouvres − absences) × affectation, en jours-personne. L'affe
 
 | ressource | periode | jours_ouvres | absences | affectation | capacite |
 |---|---|---|---|---|---|
-| ANA | 12/2026 | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-b) |
-| ANA | 01/2027 | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-b) |
-| ANA | 02/2027 | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-b) |
-| DEV1 | 12/2026 | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-b) |
-| DEV1 | 01/2027 | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-b) |
-| DEV1 | 02/2027 | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-b) |
-| DEV2 | 12/2026 | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-b) |
-| DEV2 | 01/2027 | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-b) |
-| DEV2 | 02/2027 | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-b) |
-| TEST | 12/2026 | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-b) |
-| TEST | 01/2027 | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-b) |
-| TEST | 02/2027 | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-b) |
-| KARIM | 12/2026 | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-b) |
-| KARIM | 01/2027 | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-b) |
-| KARIM | 02/2027 | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-a) | TODO(TP4.2-b) |
+| ANA | 12/2026 | 26 | 0 | TODO(TP4.2-a) | TODO(TP4.2-b) |
+| ANA | 01/2027 | 30 | 0 | TODO(TP4.2-a) | TODO(TP4.2-b) |
+| ANA | 02/2027 | 28 | 0 | TODO(TP4.2-a) | TODO(TP4.2-b) |
+| DEV1 | 12/2026 | 26 | 0 | TODO(TP4.2-a) | TODO(TP4.2-b) |
+| DEV1 | 01/2027 | 30 | 0 | TODO(TP4.2-a) | TODO(TP4.2-b) |
+| DEV1 | 02/2027 | 28 | 3 | TODO(TP4.2-a) | TODO(TP4.2-b) |
+| DEV2 | 12/2026 | 26 | 0 | TODO(TP4.2-a) | TODO(TP4.2-b) |
+| DEV2 | 01/2027 | 30 | 0 | TODO(TP4.2-a) | TODO(TP4.2-b) |
+| DEV2 | 02/2027 | 28 | 0 | TODO(TP4.2-a) | TODO(TP4.2-b) |
+| TEST | 12/2026 | 26 | 0 | TODO(TP4.2-a) | TODO(TP4.2-b) |
+| TEST | 01/2027 | 30 | 0 | TODO(TP4.2-a) | TODO(TP4.2-b) |
+| TEST | 02/2027 | 28 | 2 | TODO(TP4.2-a) | TODO(TP4.2-b) |
+| KARIM | 12/2026 | 26 | 0 | TODO(TP4.2-a) | TODO(TP4.2-b) |
+| KARIM | 01/2027 | 30 | 0 | TODO(TP4.2-a) | TODO(TP4.2-b) |
+| KARIM | 02/2027 | 28 | 0 | TODO(TP4.2-a) | TODO(TP4.2-b) |
 
 Ressource dont la capacité est inférieure à la charge du mois : TODO(TP4.2-c)
 
