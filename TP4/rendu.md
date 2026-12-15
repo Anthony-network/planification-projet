@@ -50,5 +50,8 @@ Ressource dont la capacité est inférieure à la charge du mois : TODO(TP4.2-c)
 ## Bonus
 
 TP4.B1 (TP4/donnees.md, section « Bonus ») : TODO(TP4.B1)
+KARIM:
+- JANVIER: 12.5 de capacité
+- FEVRIER: 11.5 de capacité
 
 TP4.B2 (TP4/donnees.md, section « Bonus 2 ») : TODO(TP4.B2)
