@@ -55,3 +55,10 @@ KARIM:
 - FEVRIER: 11.5 de capacité
 
 TP4.B2 (TP4/donnees.md, section « Bonus 2 ») : TODO(TP4.B2)
+| ressource | periode | jours_ouvres | absences | affectation | capacite |
+|---|---|---|---|---|---|
+| ANA |01/2027|	29 |	0 |	0.5 | 14.5
+| DEV1 |01/2027| 29 |	0	| 1 | 29
+| DEV2 |01/2027|	29 |	0 |	0.8 | 23.2
+| TEST |01/2027|	29 |	0 |	0.75 | 21.75
+| KARIM	|01/2027|	29 |	0	| 0.5 | 14.5
