@@ -18,7 +18,7 @@ Attendu : tous les liens de chaque phrase.
 
 ## 2. Le calcul à la main (65 min)
 
-1. Remplissez le tableau « Calcul », une ligne par tâche et par jalon.
+1. Remplissez le tableau « Calcul ». T1, J1 et J3 sont donnés : J3 vérifie votre calcul.
 2. Au plus tôt, du début vers la fin : fin = début + durée.
 3. Au plus tard, de la fin vers le début : début = fin − durée.
 4. Marge = début au plus tard − début au plus tôt.
