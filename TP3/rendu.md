@@ -27,9 +27,9 @@ E = (O + 4M + P) ÷ 6, en jours-personne. Quand P dépasse le double de O, écri
 
 | id | risque | probabilite | impact | criticite | parade | responsable |
 |---|---|---|---|---|---|---|
-| R1 | Format des mails pas encore validé par Thomas. | 2 | 1 | 2| Faire validée le format de mail par thomas avant la mise en prod |  |
-| R2 | Nombre d'anomalies inconnu. | 9 | 3 | 3 | Faire la phases de teste sur un environnement de teste |  |
-| R3 | Documentation du prestataire pas encore reçue. | 4 | 2 | 2 | Demander lors de la validation du prestataire par la directrice financière |  |
+| R1 | Format des mails pas encore validé par Thomas. | 2 | 1 | 2| Faire validée le format de mail par thomas avant la mise en prod | dev 1 |
+| R2 | Nombre d'anomalies inconnu. | 9 | 3 | 3 | Faire la phases de teste sur un environnement de teste | Analyste |
+| R3 | Documentation du prestataire pas encore reçue. | 4 | 2 | 2 | Demander lors de la validation du prestataire par la directrice financière | Analyste |
 
 La provision est la ligne PROV du tableau « Estimation » : un tiers de la somme des P − E, arrondi au jour. On ne gonfle aucune tâche.
 
