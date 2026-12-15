@@ -17,8 +17,8 @@ Le jour 0 est le début du lundi 07/12/2026. fin = début + durée, en jours ouv
 
 | id | debut_tot | fin_tot | debut_tard | fin_tard | marge |
 |---|---|---|---|---|---|
-| T1 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| J1 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
+| T1 | 0 | 5 | 0 | 5 | 0 |
+| J1 | 5 | 5 | 5 | 5 | 0 |
 | T2 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
 | T3 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
 | J2 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
@@ -27,7 +27,7 @@ Le jour 0 est le début du lundi 07/12/2026. fin = début + durée, en jours ouv
 | T6 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
 | T7 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
 | T8 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| J3 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
+| J3 | 39 | 39 | 39 | 39 | 0 |
 | T9 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
 | T10 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
 | PROV | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
