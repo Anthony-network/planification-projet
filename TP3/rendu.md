@@ -27,9 +27,9 @@ E = (O + 4M + P) ÷ 6, en jours-personne. Quand P dépasse le double de O, écri
 
 | id | risque | probabilite | impact | criticite | parade | responsable |
 |---|---|---|---|---|---|---|
-| R1 | TODO(TP3.2-a) |  |  | TODO(TP3.2-b) |  |  |
-| R2 | TODO(TP3.2-a) |  |  | TODO(TP3.2-b) |  |  |
-| R3 | TODO(TP3.2-a) |  |  | TODO(TP3.2-b) |  |  |
+| R1 | Format des mails pas encore validé par Thomas. | 1 |  | Faire validée le format de mail par thomas avant la mise en prod |  |  |
+| R2 | Nombre d'anomalies inconnu. |3  |  |  | Faire la phases de teste sur un environnement de teste |  |
+| R3 | Documentation du prestataire pas encore reçue. | 2 |  | Demander lors de la validation du prestataire par la directrice financière |  |  |
 
 La provision est la ligne PROV du tableau « Estimation » : un tiers de la somme des P − E, arrondi au jour. On ne gonfle aucune tâche.
 
