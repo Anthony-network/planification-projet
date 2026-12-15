@@ -39,7 +39,7 @@ Probabilité et impact : 1 faible, 2 moyen, 3 fort.
 ## TP3.3 Affectations
 
 Dans planning.gan, donnez à chaque tâche une personne du cas et sa part du temps (entre 0 et 100 %). Saisissez aussi la durée de chaque tâche (E ÷ affectation, en jours ouvrés), et ajoutez la tâche « PROV Provision » dans le lot Mise en service.
-
+Si une personne passe moin de temps sur une tache, la durée de la réalisation de la taches augmente.
 
 ## Bonus
 
