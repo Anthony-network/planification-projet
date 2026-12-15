@@ -10,12 +10,12 @@ Date de suivi : le 15/01/2027, à la fin de la journée. avancement = fait ÷ (f
 
 | id | fait | reste | avancement | ecart_baseline |
 |---|---|---|---|---|
-| T1 | TODO(TP7.1-a) | TODO(TP7.1-a) | TODO(TP7.1-b) | TODO(TP7.1-c) |
-| T2 | TODO(TP7.1-a) | TODO(TP7.1-a) | TODO(TP7.1-b) | TODO(TP7.1-c) |
-| T3 | TODO(TP7.1-a) | TODO(TP7.1-a) | TODO(TP7.1-b) | TODO(TP7.1-c) |
-| T4 | TODO(TP7.1-a) | TODO(TP7.1-a) | TODO(TP7.1-b) | TODO(TP7.1-c) |
-| T6 | TODO(TP7.1-a) | TODO(TP7.1-a) | TODO(TP7.1-b) | TODO(TP7.1-c) |
-| C1 | TODO(TP7.1-a) | TODO(TP7.1-a) | TODO(TP7.1-b) | TODO(TP7.1-c) |
+| T1 | 5 | 0 | TODO(TP7.1-b) | TODO(TP7.1-c) |
+| T2 | 8 | 0 | TODO(TP7.1-b) | TODO(TP7.1-c) |
+| T3 | 6 | 0 | TODO(TP7.1-b) | TODO(TP7.1-c) |
+| T4 | 11 | 3 | TODO(TP7.1-b) | TODO(TP7.1-c) |
+| T6 | 4 | 0 | TODO(TP7.1-b) | TODO(TP7.1-c) |
+| C1 | 4 | 0 | TODO(TP7.1-b) | TODO(TP7.1-c) |
 
 Dans planning.gan, saisissez l'avancement de chaque tâche, le même que dans le tableau (propriétés de la tâche, « Avancement »).
 
@@ -44,5 +44,4 @@ TODO(TP7.2-c)
 ## Bonus
 
 TODO(TP7.B1)
-
 
