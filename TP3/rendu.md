@@ -20,7 +20,7 @@ E = (O + 4M + P) ÷ 6, en jours-personne. Quand P dépasse le double de O, écri
 | T8 | Recette | 4 | 5 | 12 | 6 | certains taches de teste peuvent prendre plus de temps |
 | T9 | Installation en production | 1 | 2 | 3 | 2 | problème lors de la mise en prod, compatibilité des paquets |
 | T10 | Formation de l'équipe de l'entrepôt | 1 | 2 | 3 | 2 | certains membre de l'equipe sont absent lors de la formation |
-| PROV | provision |  |  |  | 27 |  |
+| PROV | provision |  |  | 27 |  |  |
 
 
 ## TP3.2 Risques et provision
