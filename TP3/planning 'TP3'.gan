@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?><project name="Application de commande en ligne — GrandArome (fictif)" company="GrandArome (fictif)" webLink="" view-date="2026-12-07" view-index="0" version="3.4.3400" locale="fr_FR">
+    <description><![CDATA[Cas fictif, exercice pédagogique. Lancement le lundi 07/12/2026 ; mise en service imposée le lundi 01/03/2027.]]></description>
+    <view zooming-state="default:3" id="gantt-chart">
+        <field id="tpd3" name="Nom" width="117" order="0"/>
+        <field id="tpd4" name="Date de début" width="51" order="1"/>
+        <field id="tpd5" name="Date de fin" width="51" order="2"/>
+        <field id="tpd6" name="Durée" width="28" order="3"/>
+        <field id="tpd9" name="Prédécesseurs" width="44" order="4"/>
+        <field id="tpc0" name="Decideur" width="57" order="5"/>
+        <option id="filter.completedTasks" value="false"/>
+        <option id="filter.dueTodayTasks" value="false"/>
+        <option id="filter.overdueTasks" value="false"/>
+        <option id="filter.inProgressTodayTasks" value="false"/>
+        <option id="divider" value="0.45646506777893636"/>
+        <option id="color.recent"><![CDATA[#800080]]></option>
+        <filters>
+            <filter title="filter.completedTasks" description="" is-built-in="true" is-enabled="false"/>
+            <filter title="filter.dueTodayTasks" description="" is-built-in="true" is-enabled="false"/>
+            <filter title="filter.overdueTasks" description="" is-built-in="true" is-enabled="false"/>
+            <filter title="filter.inProgressTodayTasks" description="" is-built-in="true" is-enabled="false"/>
+        </filters>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Nom" width="259" order="0"/>
+        <field id="1" name="Rôle par défaut" width="99" order="1"/>
+    </view>
+    <!-- -->
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+        <date year="2026" month="12" date="25" type="HOLIDAY"><![CDATA[Jour férié]]></date>
+        <date year="2026" month="12" date="28" type="HOLIDAY"><![CDATA[Fermeture de GrandArome (fictif)]]></date>
+        <date year="2026" month="12" date="29" type="HOLIDAY"><![CDATA[Fermeture de GrandArome (fictif)]]></date>
+        <date year="2026" month="12" date="30" type="HOLIDAY"><![CDATA[Fermeture de GrandArome (fictif)]]></date>
+        <date year="2026" month="12" date="31" type="HOLIDAY"><![CDATA[Fermeture de GrandArome (fictif)]]></date>
+        <date year="2027" month="1" date="1" type="HOLIDAY"><![CDATA[Jour férié]]></date>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+            <taskproperty id="tpc0" name="Decideur" type="custom" valuetype="text" defaultvalue="Directrice financière"/>
+        </taskproperties>
+        <task id="24" uid="89c98e81505045e2894a2cb93d503539" name="Site commande de cafés" color="#800080" meeting="false" start="2026-12-07" duration="10" complete="0" expand="true">
+            <customproperty taskproperty-id="tpc0" value="ROW ()"/>
+            <task id="25" uid="a2d23515396d4eac900c9f4dcbad5c34" name="Cadrage" meeting="false" start="2026-12-07" duration="8" complete="0" expand="false">
+                <customproperty taskproperty-id="tpc0" value="ROW ()"/>
+                <task id="45" uid="3a82c0c9aef54173b4e35a7d03a62dc0" name="Cahier des charges" meeting="false" start="2026-12-07" duration="5" complete="0" expand="true" cost-manual-value="100" cost-calculated="false">
+                    <customproperty taskproperty-id="tpc0" value=""/>
+                </task>
+                <task id="48" uid="284c3ae4ba1649bfadb17ae49be6beec" name="Maquettes des écrans" meeting="false" start="2026-12-07" duration="8" complete="0" expand="true" cost-manual-value="50" cost-calculated="false">
+                    <customproperty taskproperty-id="tpc0" value=""/>
+                </task>
+                <task id="46" uid="9c840de26be744c8b4816e50adfafd41" name="Besoins validés" meeting="true" start="2026-12-07" duration="0" complete="0" expand="true">
+                    <customproperty taskproperty-id="tpc0" value=""/>
+                </task>
+            </task>
+            <task id="47" uid="8cdc84fbec3242cbb82401ee2e80197b" name="Conception" meeting="false" start="2026-12-07" duration="6" complete="0" expand="false">
+                <customproperty taskproperty-id="tpc0" value=""/>
+                <task id="49" uid="79213d137def449eb7e7fe080b104e7b" name="Modèle des données" meeting="false" start="2026-12-07" duration="6" complete="0" expand="true" cost-manual-value="50" cost-calculated="false">
+                    <customproperty taskproperty-id="tpc0" value=""/>
+                </task>
+                <task id="50" uid="64aac163310f432f8f13c2b1ca0834c5" name="Choix du prestataire de paiement validé" meeting="true" start="2026-12-07" duration="0" complete="0" expand="true">
+                    <customproperty taskproperty-id="tpc0" value=""/>
+                </task>
+            </task>
+            <task id="51" uid="025e85f527cc4be0a91b80921cbe796e" name="Réalisation" meeting="false" start="2026-12-07" duration="10" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value=""/>
+                <task id="52" uid="7a3944508a50499aa3442089df7142ba" name="Écran de commande" meeting="false" start="2026-12-07" duration="10" complete="0" expand="true" cost-manual-value="80" cost-calculated="false">
+                    <customproperty taskproperty-id="tpc0" value=""/>
+                </task>
+                <task id="53" uid="2de74990a3a84fb8a31844ed10a461ed" name="Intégration du paiement" meeting="false" start="2026-12-07" duration="6" complete="0" expand="true" cost-manual-value="100" cost-calculated="false">
+                    <customproperty taskproperty-id="tpc0" value=""/>
+                </task>
+                <task id="54" uid="10d0344f5e2b44f7a8152f756a09c989" name="Envoi des commandes à l'entrepôt" meeting="false" start="2026-12-07" duration="4" complete="0" expand="true" cost-manual-value="100" cost-calculated="false">
+                    <customproperty taskproperty-id="tpc0" value=""/>
+                </task>
+                <task id="55" uid="f7393b235a7c4a3c9a8c7e83c760d2ed" name="Mails de confirmation et historique" meeting="false" start="2026-12-07" duration="5" complete="0" expand="true" cost-manual-value="80" cost-calculated="false">
+                    <customproperty taskproperty-id="tpc0" value=""/>
+                </task>
+            </task>
+            <task id="40" uid="3752098819ac4ec98033a207c27aae38" name="Recette" meeting="false" start="2026-12-07" duration="8" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="ROW ()"/>
+                <task id="41" uid="e0afaf477d9f48a09a668a0069b68385" name="Recette" meeting="false" start="2026-12-07" duration="8" complete="0" expand="true" cost-manual-value="75" cost-calculated="false">
+                    <customproperty taskproperty-id="tpc0" value="ROW ()"/>
+                </task>
+                <task id="42" uid="30883012da4d4e25b0fa67d1499ae511" name="Recette signée" meeting="true" start="2026-12-07" duration="0" complete="0" expand="true">
+                    <customproperty taskproperty-id="tpc0" value="ROW ()"/>
+                </task>
+            </task>
+            <task id="43" uid="f5a4e31260af4da4b75c14ec4360c91a" name="Mise en service" meeting="false" start="2026-12-07" duration="9" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="ROW ()"/>
+                <task id="34" uid="990ecfd4827e4451b8134fd148c95464" name="Installation en production" meeting="false" start="2026-12-07" duration="2" complete="0" expand="true" cost-manual-value="100" cost-calculated="false">
+                    <customproperty taskproperty-id="tpc0" value="ROW ()"/>
+                </task>
+                <task id="56" uid="d9406b74154f40edb672339c6ee60eb2" name="Formation de l'équipe de l'entrepôt" meeting="false" start="2026-12-07" duration="4" complete="0" expand="true" cost-manual-value="50" cost-calculated="false">
+                    <customproperty taskproperty-id="tpc0" value=""/>
+                </task>
+                <task id="57" uid="648497e4e1d948679e1a48ae350cf3f2" name="PROV Provision" meeting="false" start="2026-12-07" duration="9" complete="0" expand="true">
+                    <customproperty taskproperty-id="tpc0" value=""/>
+                </task>
+                <task id="44" uid="3688aa1ae4b44a338183df43f4561ad2" name="Mise en service" meeting="true" start="2026-12-07" duration="0" complete="0" expand="true">
+                    <customproperty taskproperty-id="tpc0" value="ROW ()"/>
+                </task>
+            </task>
+        </task>
+    </tasks>
+    <resources>
+        <resource id="0" name="Analyste" function="Default:1" contacts="" phone=""/>
+        <resource id="1" name="Développeur 1" function="Default:1" contacts="" phone=""/>
+        <resource id="2" name="Développeuse 2" function="Default:1" contacts="" phone=""/>
+        <resource id="3" name="Testeuse" function="Default:1" contacts="" phone=""/>
+        <resource id="4" name="Karim Caisse" function="Default:1" contacts="" phone=""/>
+    </resources>
+    <allocations>
+        <allocation task-id="45" resource-id="0" function="Default:1" responsible="false" load="100.0"/>
+        <allocation task-id="48" resource-id="0" function="Default:1" responsible="false" load="100.0"/>
+        <allocation task-id="49" resource-id="1" function="Default:1" responsible="false" load="100.0"/>
+        <allocation task-id="53" resource-id="1" function="Default:1" responsible="false" load="100.0"/>
+        <allocation task-id="54" resource-id="1" function="Default:1" responsible="false" load="100.0"/>
+        <allocation task-id="34" resource-id="1" function="Default:1" responsible="false" load="100.0"/>
+        <allocation task-id="52" resource-id="2" function="Default:1" responsible="false" load="100.0"/>
+        <allocation task-id="41" resource-id="3" function="Default:1" responsible="false" load="100.0"/>
+        <allocation task-id="56" resource-id="4" function="Default:1" responsible="false" load="100.0"/>
+    </allocations>
+    <vacations/>
+    <previous/>
+    <roles roleset-name="Default"/>
+</project>
