@@ -43,7 +43,7 @@ Si une personne passe moin de temps sur une tache, la durée de la réalisation 
 
 ## Bonus
 
-TP3.B1 :C'est risquer car la valeur optimiste ne prend pas en compte, les avaries du projet, les retard, absence de personnes. L'estimation de la durée de fin du projet est de 44 jours, en prenant que les valeurs optimistes on arrive à 29 jours. Donc moi de 10 jours pas réalisable. 
+TP3.B1 :C'est risquer car la valeur optimiste ne prend pas en compte, les avaries du projet, les retard, absence de personnes. L'estimation de la charge de travaille de fin du projet est de 44 , en prenant que les valeurs optimistes on arrive à 29. Donc moi de 10 pas réalisable. 
 
 TP3.B2 (planning.gan) :
 Total: 29 000
