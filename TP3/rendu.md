@@ -12,15 +12,15 @@ E = (O + 4M + P) ÷ 6, en jours-personne. Quand P dépasse le double de O, écri
 |---|---|---|---|---|---|---|
 | T1 | Cahier des charges | 4 | 5 | 6 | 5 | - |
 | T2 | Maquettes des écrans | 3 | 4 | 5 | 4 | - |
-| T3 | Modèle des données | 2 | 3 | 4 | 3 | le calcul n'est pas définie  |
+| T3 | Modèle des données | 2 | 3 | 4 | 3 | -  |
 | T4 | Écran de commande | 6 | 8 | 10 | 8| - |
 | T5 | Intégration du paiement | 3 | 5 | 13 | 6 | le module n'arrive pas à temps, pas de date livraison spécifier par le prestataire |
-| T6 | Envoi des commandes à l'entrepôt | 3 | 4 | 5 | 4 | les commandes n'arrive pas à temps |
+| T6 | Envoi des commandes à l'entrepôt | 3 | 4 | 5 | 4 | - |
 | T7 | Mails de confirmation et historique | 2 | 3 | 10 | 4 | problème sur la conception  |
 | T8 | Recette | 4 | 5 | 12 | 6 | certains taches de teste peuvent prendre plus de temps |
 | T9 | Installation en production | 1 | 2 | 3 | 2 | problème lors de la mise en prod, compatibilité des paquets |
 | T10 | Formation de l'équipe de l'entrepôt | 1 | 2 | 3 | 2 | certains membre de l'equipe sont absent lors de la formation |
-| PROV | provision |  |  | 27 |  |  |
+| PROV | provision |  |  |  | 9 |  |
 
 
 ## TP3.2 Risques et provision
