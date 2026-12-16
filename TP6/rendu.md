@@ -31,6 +31,10 @@ C1: jours de retard : 4, 5 jours, cout 1000euros
 C2: jours de retard : 2, 7 jours, cout 1000euros 
 C2: jours de retard : 2, 7 jours, cout 1000euros
 
+Total:
+JR: 8j 
+JPR:1j
+Cout: 4000 euros 
 ### Décision demandée
 
 TODO(TP6.2-c)
