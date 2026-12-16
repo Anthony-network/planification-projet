@@ -11,7 +11,7 @@ Jours ouvrés du 07/12/2026 au 26/02/2027, mois par mois :
 | periode | jours_ouvres |
 |---|---|
 | 12/2026 | 26 |
-| 01/2027 | 30 |
+| 01/2027 | 20 |
 | 02/2027 | 28 |
 | total   | 84 |
 
