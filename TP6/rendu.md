@@ -7,7 +7,7 @@ Remplacez chaque TODO par votre réponse. Gardez les titres et les en-têtes de 
 | theme | concerne | raison | ajout |
 |---|---|---|---|
 | données personnelles | Oui | L'application gardera le nom, l'adresse et les commandes de nos clients | T2 Maquettes des écrans |
-| accessibilité | oui | ODILE veut une vérification de la lecture des écrans et de la navigation au clavier | T4 Écran de commande|
+| accessibilité | oui | ODILE veut une vérification de la lecture des écrans et de la navigation au clavier |-|
 | paiement | oui | Le prestataire de paiement traite les paiements | T5 Intégration du paiement |
 | sécurité | Oui | Les clients auront un compte et un mot de passe. | T2	Maquettes des écrans |
 | délais de validation externes | oui | ODILE effectue la validation avant la mise en production | - |
