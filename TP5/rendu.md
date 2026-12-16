@@ -19,19 +19,19 @@ Le jour 0 est le début du lundi 07/12/2026. fin = début + durée, en jours ouv
 |---|---|---|---|---|---|
 | T1 | 0 | 5 | 0 | 5 | 0 |
 | J1 | 5 | 5 | 5 | 5 | 0 |
-| T2 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| T3 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| J2 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| T4 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| T5 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| T6 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| T7 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| T8 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
+| T2 | 5 | 13 | 5 | 13 | 0 |
+| T3 | 5 | 11 | 11 | 13 | 2 |
+| J2 | 11 | 11 | 11 | 11 | 0 |
+| T4 | 13 | 23 | 13 | 23 | 0 |
+| T5 | 25 | 31 | 25 | 31 | 0 |
+| T6 | 5 | 9 | 9 | 31 | 22 |
+| T7 | 23 | 28 | 28 | 31 | 3 |
+| T8 | 31 | 39 | 31 | 31 | 0 |
 | J3 | 39 | 39 | 39 | 39 | 0 |
-| T9 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| T10 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| PROV | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| J4 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
+| T9 | 39 | 41 | 39 | 41 | 0 |
+| T10 | 41 | 45 | 41 | 45 | 0 |
+| PROV | 45 | 54 | 45 | 54 | 0 |
+| J4 | 54 | 54 | 54 | 54 | 0 |
 
 
 ## TP5.3 Le chemin critique
