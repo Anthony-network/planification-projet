@@ -27,7 +27,9 @@ Dans planning.gan, chaque obligation concernée devient une tâche ou un jalon, 
 
 ### Impact
 
-TODO(TP6.2-b)
+C1: jours de retard : 4, 5 jours, cout 1000euros
+C2: jours de retard : 2, 7 jours, cout 1000euros 
+C2: jours de retard : 2, 7 jours, cout 1000euros
 
 ### Décision demandée
 
