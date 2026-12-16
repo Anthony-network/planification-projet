@@ -44,6 +44,7 @@ Tâches à marge nulle, dans l'ordre :
 5. Recette
 6. Formation de l'équipe de l'entrepôt
 7. Provision
+   
 Durée du projet : 50j
 
 
