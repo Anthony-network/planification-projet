@@ -55,9 +55,10 @@ Votre planning.gan est en retard ou cassé ? Remplacez-le par corriges/TP5-parti
 ## 1. La surcharge (70 min)
 
 1. Prédisez : pour supprimer la surcharge, faut-il reculer la fin du projet ?
-2. Dans le Diagramme des Ressources, trouvez qui dépasse 100 %, et quand.
-3. Décalez une tâche non critique, sans dépasser sa marge. Prenez le plus petit décalage qui supprime la surcharge (champ « Retard » du lien qui la précède).
-4. Dans rendu.md, notez la tâche décalée, le nombre de jours et la date de fin du projet.
+- Pour supprimer la surcharge d'un dev il faut basculer la tache "Envoi des commandes à l'entrepôt" du dev1 au dev2.
+3. Dans le Diagramme des Ressources, trouvez qui dépasse 100 %, et quand.
+4. Décalez une tâche non critique, sans dépasser sa marge. Prenez le plus petit décalage qui supprime la surcharge (champ « Retard » du lien qui la précède).
+5. Dans rendu.md, notez la tâche décalée, le nombre de jours et la date de fin du projet.
 
 Indice : les marges sont dans donnees-2.md. Si la marge est trop petite, la fin du projet recule.
 
