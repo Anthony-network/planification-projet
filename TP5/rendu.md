@@ -6,7 +6,7 @@ Remplacez chaque TODO par votre réponse. Gardez les titres et les en-têtes de 
 
 ## TP5.1 Les liens
 
-Rien à écrire ici : tout se fait dans planning.gan. Créez les liens décrits par les phrases, avec leur type et leur décalage (colonne « Retard » de l'onglet Prédécesseurs).ff
+Rien à écrire ici : tout se fait dans planning.gan. Créez les liens décrits par les phrases, avec leur type et leur décalage (colonne « Retard » de l'onglet Prédécesseurs).
 
 
 ## TP5.2 Le calcul à la main
