@@ -38,14 +38,15 @@ Le jour 0 est le début du lundi 07/12/2026. fin = début + durée, en jours ouv
 
 Tâches à marge nulle, dans l'ordre : 
 1. Cahier des charges 
-2. Modèle des données 
+2. Maquettes des écrans 
 3. Écran de commande
 4. Intégration du paiement
 5. Recette
-6. Formation de l'équipe de l'entrepôt
-7. Provision
+6. Installation en production
+7. Formation de l'équipe de l'entrepôt
+8. Provision
    
-Durée du projet : 50j
+Durée du projet : 54j
 
 
 ## Partie 2 — Surcharge et baseline
