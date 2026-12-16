@@ -6,11 +6,11 @@ Remplacez chaque TODO par votre réponse. Gardez les titres et les en-têtes de 
 
 | theme | concerne | raison | ajout |
 |---|---|---|---|
-| données personnelles | TODO(TP6.1-a) | TODO(TP6.1-a) | TODO(TP6.1-b) |
-| accessibilité | TODO(TP6.1-a) | TODO(TP6.1-a) | TODO(TP6.1-b) |
-| paiement | TODO(TP6.1-a) | TODO(TP6.1-a) | TODO(TP6.1-b) |
-| sécurité | TODO(TP6.1-a) | TODO(TP6.1-a) | TODO(TP6.1-b) |
-| délais de validation externes | TODO(TP6.1-a) | TODO(TP6.1-a) | TODO(TP6.1-b) |
+| données personnelles | Oui | Les informations sur les clients | T2 Maquettes des écrans |
+| accessibilité | Oui | Il y a une vérifications de l'accessibilité sur le site web | T4 Écran de commande |
+| paiement | - | - | -|
+| sécurité | Oui | Revue de la sécurité | T5 Intégration du paiement |
+| délais de validation externes | - | - | - |
 
 Dans la colonne « ajout », écrivez l'id et le nom de la tâche ou du jalon ajouté. C1 à C3 sont donnés ; vos nouvelles tâches s'appellent C4, C5…, vos nouveaux jalons J5, J6…. Écrivez « — » si le thème ne vous concerne pas.
 
