@@ -55,7 +55,7 @@ Durée du projet : 54j
 
 Ressource surchargée et période : DEV 1 du 14/12/2026 au 18/12/2026.
 
-Tâche décalée et nombre de jours : Envoi des commandes à l'entrepôt, de 8 jours 
+Tâche décalée et nombre de jours : Envoi des commandes à l'entrepôt, de 6 jours 
 
 Date de fin du projet : 01/03/2027
 
