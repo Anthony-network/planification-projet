@@ -68,7 +68,8 @@ Attendu : plus aucune barre au-dessus de 100 %.
 ## 2. La baseline (50 min)
 
 1. Prédisez : après le nouvel état de référence, la date de fin change-t-elle ?
-2. Après le décalage, enregistrez un état de référence : « Etats de référence du projet… », puis « Nouvel état de référence ».
+- Non la date de fin ne change pas, car la tache à était retarder en utilisant sa marche 
+3. Après le décalage, enregistrez un état de référence : « Etats de référence du projet… », puis « Nouvel état de référence ».
 
 Indice : c'est la photo du planning validé : on y comparera le réel au TP7.
 
