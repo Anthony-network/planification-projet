@@ -53,11 +53,11 @@ Durée du projet : 54j
 
 ## TP5.4 La surcharge
 
-Ressource surchargée et période : TODO(TP5.4-a)
+Ressource surchargée et période : DEV 1 du 14/12/2026 au 18/12/2026.
 
-Tâche décalée et nombre de jours : TODO(TP5.4-b)
+Tâche décalée et nombre de jours : Envoi des commandes à l'entrepôt, de 8 jours 
 
-Date de fin du projet : TODO(TP5.4-c)
+Date de fin du projet : 01/03/2027
 
 
 ## TP5.5 La baseline
