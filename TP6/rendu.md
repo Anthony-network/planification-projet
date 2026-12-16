@@ -6,11 +6,11 @@ Remplacez chaque TODO par votre réponse. Gardez les titres et les en-têtes de 
 
 | theme | concerne | raison | ajout |
 |---|---|---|---|
-| données personnelles | Oui | Les informations sur les clients | T2 Maquettes des écrans |
-| accessibilité | Oui | Il y a une vérifications de l'accessibilité sur le site web | T4 Écran de commande |
-| paiement | - | - | -|
-| sécurité | Oui | Revue de la sécurité | T5 Intégration du paiement |
-| délais de validation externes | - | - | - |
+| données personnelles | Oui | L'application gardera le nom, l'adresse et les commandes de nos clients | T2 Maquettes des écrans |
+| accessibilité | - | - | -|
+| paiement | oui | Le prestataire de paiement traite les paiements | T5 Intégration du paiement |
+| sécurité | Oui | Les clients auront un compte et un mot de passe. | T2	Maquettes des écrans |
+| délais de validation externes | oui | ODILE effectue la validation avant la mise en production | - |
 
 Dans la colonne « ajout », écrivez l'id et le nom de la tâche ou du jalon ajouté. C1 à C3 sont donnés ; vos nouvelles tâches s'appellent C4, C5…, vos nouveaux jalons J5, J6…. Écrivez « — » si le thème ne vous concerne pas.
 
