@@ -35,9 +35,10 @@ Total:
 JR: 8j 
 JPR:1j
 Cout: 4000 euros 
+
 ### Décision demandée
 
-TODO(TP6.2-c)
+Ne rien installer en production avant sa validation. 
 
 
 ## Bonus
