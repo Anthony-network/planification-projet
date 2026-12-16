@@ -21,7 +21,9 @@ Dans planning.gan, chaque obligation concernée devient une tâche ou un jalon, 
 
 ### Constat
 
-TODO(TP6.2-a)
+- Information des clients sur leurs données
+- Revue de sécurité
+- Vérification de l'accessibilité
 
 ### Impact
 
