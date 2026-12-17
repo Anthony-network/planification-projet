@@ -29,9 +29,9 @@ Une ligne par fait de « Ce qui s'est passé » (TP8/donnees.md), avec son type 
 
 Trois actions pour le prochain projet. Chacune commence par un verbe, dit qui la fait, et se rattache à un écart de l'étape 1.
 
-1. TODO(TP8.2-a)
-2. TODO(TP8.2-a)
-3. TODO(TP8.2-a)
+1. Effectuer un états des lieu avec la développeuse 2 
+2. Organiser une réunion avec le developpeur 1 et le prestataire.
+3. Vérifier l'états d'avancement de la tache avec la développeuse 2
 
 Action sur l'estimation (TP3) : TODO(TP8.2-b) ; action sur le suivi (TP7) : TODO(TP8.2-b).
 
