@@ -10,10 +10,10 @@ La date prévue est celle de la baseline : les jalons ont les mêmes dates dans 
 
 | jalon | prevu | reel | ecart |
 |---|---|---|---|
-| J1 Besoins validés | TODO(TP8.1-a) | TODO(TP8.1-a) | TODO(TP8.1-a) |
-| J2 Choix du prestataire de paiement validé | TODO(TP8.1-a) | TODO(TP8.1-a) | TODO(TP8.1-a) |
-| J3 Recette signée | TODO(TP8.1-a) | TODO(TP8.1-a) | TODO(TP8.1-a) |
-| J4 Mise en service | TODO(TP8.1-a) | TODO(TP8.1-a) | TODO(TP8.1-a) |
+| J1 Besoins validés | 14/12/2026 | 14/12/2026 | 0 |
+| J2 Choix du prestataire de paiement validé | 22/12/2026 | 22/12/2026 | 0 |
+| J3 Recette signée | 08/02/2027 | 26/02/2027 | 18 |
+| J4 Mise en service | 01/03/2027 | 12/03/2027 | 11 |
 
 Une ligne par fait de « Ce qui s'est passé » (TP8/donnees.md), avec son type : estimation, imprévu ou changement de périmètre. prevu et reel sont des durées en jours ouvrés. Le prévu vient de la baseline après comité. Pour les obligations de conformité, prenez C4 : elle n'existait pas dans la première baseline (TP5), donc prevu = 0.
 
