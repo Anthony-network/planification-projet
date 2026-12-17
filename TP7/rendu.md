@@ -36,6 +36,7 @@ Il reste la taches T4 Écran de commande qui est à 80% finie, il en reste 20% �
 
 ### Ce qui a changé
 La tache T4 Écran de commande était prévue par default effectuer en 10 jours mais actuellement elle accuse un retard de 4 jours par rapport a la baseline. Cela retarde toute les taches suivantes de 4 jours, donc le projet finira avec 4 jours de retard sur la date prévue.
+Et la tache T5 Notre module de paiement aura deux semaines de retard
 
 ### Les risques
 Le retard de cette taches peut avoir un impact sur les taches suivantes, et sur la provision qui peut prendre ce retard mais il restera 5 jours dans la provision.
