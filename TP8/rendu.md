@@ -19,10 +19,10 @@ Une ligne par fait de « Ce qui s'est passé » (TP8/donnees.md), avec son type 
 
 | tache | prevu | reel | ecart | type | cause |
 |---|---|---|---|---|---|
-| TODO(TP8.1-b) |  |  |  |  |  |
-| TODO(TP8.1-b) |  |  |  |  |  |
-| TODO(TP8.1-b) |  |  |  |  |  |
-| TODO(TP8.1-b) |  |  |  |  |  |
+| T4	Écran de commande | 10 | 14 | 4 |  |  |
+| T5	Intégration du paiement	 | 6 | 16 | 10 |  |  |
+| T7	Mails de confirmation et historique | 5 | 8 | 3 |  |  |
+|  |  |  |  |  |  |
 
 
 ## TP8.2 Les leçons
