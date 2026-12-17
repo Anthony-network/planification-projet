@@ -43,9 +43,10 @@ Le retard de la tache T5 Intégration du paiement qui est retarder de 10 jours a
 
 ### Décision demandée
 
-Soit on retarde le projet de 11 jours en utilisant la totalité de la provision. Donc la date de fin ne sera pas respecter.
-Soit on réduit le périmètre, donc les taches non essentiel pour terminer à temps le projet. A la date initialement prévue.
-
+- Soit on retarde le projet de 11 jours en utilisant la totalité de la provision. Donc la date de fin ne sera pas respecter.
+- On utilise pas la provision pour cette taches mais on a un retard de 16 jours et on laisse la provision pour d'autre taches.
+- Soit on réduit le périmètre, donc les taches non essentiel pour terminer à temps le projet. A la date initialement prévue.
+- On recrute un autre personne dans le projet, pour terminer à temps mais cela impactera le cout du projet.
 
 ## Bonus
 
