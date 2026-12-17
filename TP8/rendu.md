@@ -19,10 +19,10 @@ Une ligne par fait de « Ce qui s'est passé » (TP8/donnees.md), avec son type 
 
 | tache | prevu | reel | ecart | type | cause |
 |---|---|---|---|---|---|
-| T4	Écran de commande | 10 | 14 | 4 |  |  |
-| T5	Intégration du paiement	 | 6 | 16 | 10 |  |  |
-| T7	Mails de confirmation et historique | 5 | 8 | 3 |  |  |
-|  |  |  |  |  |  |
+| T4	Écran de commande | 10 | 14 | 4 | estimation | L'écran de commande était fini à 90% est demander encore 3 jours |
+| T5	Intégration du paiement	 | 6 | 16 | 10 | imprévu | retard de deux semaines dans la livraison du module |
+| T7	Mails de confirmation et historique | 5 | 8 | 3 | imprévu | La conception à pris plus longtemps 8 au lieu de 5 |
+| C4 Validation de conformité par Odile | 0 | 10 | 10 | changement de périmètre | Rajouts de la validation d'ODILE avant la mise en production |
 
 
 ## TP8.2 Les leçons
