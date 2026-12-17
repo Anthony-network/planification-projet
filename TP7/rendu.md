@@ -36,14 +36,15 @@ Il reste la taches T4 Écran de commande qui est à 80% finie, il en reste 20% �
 
 ### Ce qui a changé
 La tache T4 Écran de commande était prévue par default effectuer en 10 jours mais actuellement elle accuse un retard de 4 jours par rapport a la baseline. Cela retarde toute les taches suivantes de 4 jours, donc le projet finira avec 4 jours de retard sur la date prévue.
-Et la tache T5 Notre module de paiement aura deux semaines de retard
+Et la tache T5 Intégration du paiement, qui était prévue être livrer en 6 jours. Le prestataire indique le module de paiement aura deux semaines de retard. Donc 10 jours de retard, au total 16 jours. Sachant que la provision est de 5 jours, il va donc rester 11 jours si ont tape dans le provision. 
 
 ### Les risques
-Le retard de cette taches peut avoir un impact sur les taches suivantes, et sur la provision qui peut prendre ce retard mais il restera 5 jours dans la provision.
+Le retard de la tache T5 Intégration du paiement qui est retarder de 10 jours avec un total de 16 jours, donc la provision est utiliser totalement, il en reste rien. Sachant que le projet est retarder de 11 jours, si une autre tache notamment dans le recette a un retard ou a besoin de plus de temps, cela va retarder le projet directement car il n'y a pas plus de provision. 
 
 ### Décision demandée
 
-TODO(TP7.2-c)
+Soit on retarde le projet de 11 jours en utilisant la totalité de la provision. Donc la date de fin ne sera pas respecter.
+Soit on réduit le périmètre, donc les taches non essentiel pour terminer à temps le projet. A la date initialement prévue.
 
 
 ## Bonus
