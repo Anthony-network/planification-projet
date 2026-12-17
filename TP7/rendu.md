@@ -50,5 +50,5 @@ Le retard de la tache T5 Intégration du paiement qui est retarder de 10 jours a
 
 ## Bonus
 
-TODO(TP7.B1)
+Actuellement le projet accuse un retard de 11 jours sur la date prévue initialement, pour palier se retard l'ajouts d'une autre personne temporaire dans le projet peut etre necessaire mais cela aura un couts. Sachant que de base les 11 jours supplémentaire cela rajoutera de frais sur le budjet initiale. 
 
