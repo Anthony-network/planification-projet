@@ -13,7 +13,7 @@ Date de suivi : le 15/01/2027, à la fin de la journée. avancement = fait ÷ (f
 | T1 | 5 | 0 | 100% | Negatif |
 | T2 | 8 | 0 | 100% | Negatif |
 | T3 | 6 | 0 | 100% | Negatif |
-| T4 | 11 | 3 | 80% | Positif:1j |
+| T4 | 11 | 3 | 80% | Positif:4j |
 | T6 | 4 | 0 | 100% | Negatif |
 | C1 | 4 | 0 | 100% | Negatif |
 
