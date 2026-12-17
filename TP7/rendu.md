@@ -26,15 +26,19 @@ Dans planning.gan, saisissez l'avancement de chaque tâche, le même que dans le
 
 ### Où on en est
 
-TODO(TP7.2-a)
+Sur le projet du site de commande de GrandArome ont a fini les taches suivantes:
+- T1  Cahier des charges
+- T2	Maquettes des écrans
+- T3	Modèle des données
+- T6	Envoi des commandes à l'entrepôt
+- C1	Information des clients sur leurs données
+Il reste la taches T4 Écran de commande qui est à 80% finie, il en reste 20% à finir.
 
 ### Ce qui a changé
-
-TODO(TP7.2-b)
+La tache T4 Écran de commande était prévue par default effectuer en 10 jours mais actuellement elle accuse un retard de 4 jours par rapport a la baseline. Cela retarde toute les taches suivantes de 4 jours, donc le projet finira avec 4 jours de retard sur la date prévue.
 
 ### Les risques
-
-TODO(TP7.2-a)
+Le retard de cette taches peut avoir un impact sur les taches suivantes, et sur la provision qui peut prendre ce retard mais il restera 5 jours dans la provision.
 
 ### Décision demandée
 
